@@ -29,6 +29,7 @@ A sleek, modern landing page for Unicorn Digital showcasing their digital market
 ## 🚀 Features
 
 ### Sections
+
 - **Hero Section**: Eye-catching gradient background with main messaging
 - **About Section**: Company mission, approach, and impact
 - **Services Section**: 6 core services with icons and descriptions
@@ -38,6 +39,7 @@ A sleek, modern landing page for Unicorn Digital showcasing their digital market
 - **Footer**: Clean navigation and branding
 
 ### Technical Features
+
 - Responsive design (mobile-first approach)
 - Smooth scrolling navigation
 - Intersection Observer for scroll animations
@@ -48,19 +50,23 @@ A sleek, modern landing page for Unicorn Digital showcasing their digital market
 ## 📊 Client Success Stories
 
 ### Plusworld Roofing
+
 - 150% brand awareness increase
 - 2,000 qualified leads in 3 months
 - ₦10M revenue from Facebook Ads
 
 ### Lange and Grant
+
 - 255 leads generated
 - 100k+ email database cleaned
 - 80% email cost reduction
 
 ### Palton Morgan
+
 - ₦30M+ revenue generated
 
 ### Tejuosho Ultra-Modern Shopping Centre
+
 - 3,000+ leads generated
 - 200+ investors re-engaged
 - 30% footfall increase
